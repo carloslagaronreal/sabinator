@@ -155,25 +155,18 @@ Este experimento está pendiente y será la siguiente fase del proyecto.
 sabinator/
 ├── sabina_scraper.py        # Scraper de letras.com
 ├── sabina.txt               # Corpus completo (letras de Sabina)
-├── nanoGPT/
+├── nanoGPT/                 # Sacado del github oficial de nanoGPT (indicado en las referencias)
 │   ├── data/
 │   │   ├── sabina/          # Dataset char-level
 │   │   │   ├── input.txt
 │   │   │   ├── prepare.py
-│   │   │   ├── train.bin
-│   │   │   └── val.bin
-│   │   └── sabina_bpe/      # Dataset BPE
+│   │   └── sabina_bpe/      # Dataset BPE (es el mismo, solo cambia el prepare.py
 │   │       ├── input.txt
 │   │       ├── prepare.py
-│   │       ├── train.bin
-│   │       └── val.bin
 │   └── config/
 │       ├── train_sabina.py          # Config char-level
 │       └── train_sabina_bpe.py      # Config BPE
 └── results/
-    ├── char_small_sample.txt   # Generación experimento 1
-    ├── char_large_sample.txt   # Generación experimento 2
-    └── bpe_sample.txt          # Generación experimento 3
 ```
 
 ---
