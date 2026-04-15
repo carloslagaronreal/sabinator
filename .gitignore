@@ -1,0 +1,8 @@
+nanoGPT/data/sabina/train.bin
+nanoGPT/data/sabina/val.bin
+nanoGPT/data/sabina/meta.pkl
+nanoGPT/data/sabina_bpe/train.bin
+nanoGPT/data/sabina_bpe/val.bin
+nanoGPT/out-sabina/
+nanoGPT/out-sabina-bpe/
+nanoGPT/__pycache__/
